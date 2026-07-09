@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "OSETCoreSDK-E"
-  s.version      = "6.6.9.7"
+  s.version      = "6.6.9.8"
   s.summary      = "奇点广告对接"
   s.description  = <<-DESC
                       OSETCoreSDK-E 是一个专业的广告SDK，提供高效的广告展示和收益优化功能。
@@ -28,6 +28,6 @@ Pod::Spec.new do |s|
 
 
   s.dependency 'OSETCoreAd'
-    s.dependency 'AdSetQDEAdapter'
+    s.dependency 'OSETGDTAdapter','1.0.1'
 
 end
